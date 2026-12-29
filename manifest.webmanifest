@@ -1,0 +1,1 @@
+{"name": "Řemeslnický kalkulátor zakázek", "short_name": "Řemeslník", "lang": "cs", "start_url": "./", "display": "standalone", "background_color": "#DDE2E4", "theme_color": "#F5C400", "icons": [{"src": "icon.png", "sizes": "512x512", "type": "image/png"}]}
